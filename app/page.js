@@ -284,7 +284,7 @@ export default function Home() {
             </form>
             <div className="contact-info">
               {[
-                { icon: '📍', title: 'Dirección', text: 'Av. Principal 1234, CABA, Argentina' },
+                { icon: '📍', title: 'Dirección', text: 'Calle 23 N° 1773, La Plata, Buenos Aires' },
                 { icon: '📞', title: 'Teléfono', text: '(011) 1234-5678' },
                 { icon: '✉️', title: 'Email', text: 'unionsocialargentina@hotmail.com' },
                 { icon: '🕐', title: 'Horario de atención', text: 'Lunes a Viernes de 9:00 a 17:00 hs' },
