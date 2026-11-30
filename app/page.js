@@ -285,7 +285,7 @@ export default function Home() {
             <div className="contact-info">
               {[
                 { icon: '📍', title: 'Dirección', text: 'Calle 23 N° 1773, La Plata, Buenos Aires' },
-                { icon: '📞', title: 'Teléfono', text: '(011) 1234-5678' },
+                { icon: '📞', title: 'Teléfono', text: '221-4377553' },
                 { icon: '✉️', title: 'Email', text: 'unionsocialargentina@hotmail.com' },
                 { icon: '🕐', title: 'Horario de atención', text: 'Lunes a Viernes de 9:00 a 17:00 hs' },
               ].map((c, i) => (
@@ -343,7 +343,7 @@ export default function Home() {
               <h4>Contacto</h4>
               <ul className="footer-links">
                 <li><a href="#contacto">Formulario</a></li>
-                <li><a href="tel:01112345678">(011) 1234-5678</a></li>
+                <li><a href="tel:2214377553">221-4377553</a></li>
                 <li><a href="mailto:unionsocialargentina@hotmail.com">unionsocialargentina@hotmail.com</a></li>
               </ul>
             </div>
