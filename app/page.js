@@ -85,27 +85,6 @@ export default function Home() {
               Conocer servicios
             </a>
           </div>
-          <div className="hero-stats-bar">
-            <div className="stat-item">
-              <div className="stat-number">+5.000</div>
-              <div className="stat-label">Asociados</div>
-            </div>
-            <div className="stat-divider"></div>
-            <div className="stat-item">
-              <div className="stat-number">+10</div>
-              <div className="stat-label">Servicios</div>
-            </div>
-            <div className="stat-divider"></div>
-            <div className="stat-item">
-              <div className="stat-number">+15</div>
-              <div className="stat-label">Años</div>
-            </div>
-            <div className="stat-divider"></div>
-            <div className="stat-item">
-              <div className="stat-number">100%</div>
-              <div className="stat-label">Compromiso</div>
-            </div>
-          </div>
         </div>
       </section>
 
